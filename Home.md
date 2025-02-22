@@ -21,6 +21,8 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 [citywalks.live](https://citywalks.live/) 世界的城市行走
 
 
+## Notes
+
 ## [computed](https://zh-hk.vuejs.org/guide/essentials/computed)  
 
 使用 `computed` 是因為 socialLinks 是基於 props.acc 的計算屬性。這意味著 socialLinks 的值是從 props.acc 中的多個屬性計算得出的，並且當 props.acc 的值改變時，socialLinks 會自動重新計算並更新。
