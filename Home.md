@@ -25,7 +25,7 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ### Image
 
-[[Artbreeder](https://www.artbreeder.com/) A collaborative tool for creating images with AI.
+[Artbreeder](https://www.artbreeder.com/) A collaborative tool for creating images with AI.
 
 ## Notes
 
