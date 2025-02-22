@@ -23,6 +23,8 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ## AI
 
+[Creati.ai](https://creati.ai/): Discover Top AI Tools & Solutions
+
 ### Image
 
 [Artbreeder](https://www.artbreeder.com/) A collaborative tool for creating images with AI.
