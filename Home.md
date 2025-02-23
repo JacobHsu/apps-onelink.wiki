@@ -1,5 +1,7 @@
 ## Apps
 
+[Paywall Screens](https://www.paywallscreens.com/) real-world paywalls from the best apps
+
 ### PDF 
 
 [PDF Drive](https://www.pdfdrive.com/)  - Search and download PDF files for free.
@@ -23,7 +25,11 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ## AI
 
-[Creati.ai](https://creati.ai/): Discover Top AI Tools & Solutions
+[Creati.ai](https://creati.ai/): Discover Top AI Tools & Solutions  
+[Bolt.new](https://bolt.new/) Prompt, run, edit, and deploy full-stack web and mobile apps.  
+[Momo](https://momoai.co/) - AI Photo Editor  
+
+
 
 ### Image
 
