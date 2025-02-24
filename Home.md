@@ -18,7 +18,11 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ### Fit
 
-[FitAttack](https://apps.apple.com/tw/app/fitattack-work-out-at-home/id6449454470?platform=iphone): Work Out At Home
+[FitAttack](https://apps.apple.com/tw/app/fitattack-work-out-at-home/id6449454470?platform=iphone): Work Out At Home   
+
+### Journal
+
+[Blissful](https://apps.apple.com/tw/app/blissful-journal-mood-tracker/id6476490678?platform=iphone) Journal, Mood Tracker  
 
 ### Fun
 
@@ -38,7 +42,7 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ## Documents
 
-Electronic [Signature](https://apps.apple.com/tw/app/electronic-signature-creator/id6502412936?platform=ipad) Creator
+SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-signature-creator/id6502412936?platform=ipad) Creator
 
 ## Notes
 
