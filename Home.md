@@ -28,13 +28,6 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 [citywalks.live](https://citywalks.live/) 世界的城市行走
 
-## AI
-
-[Creati.ai](https://creati.ai/): Discover Top AI Tools & Solutions  
-[Bolt.new](https://bolt.new/) Prompt, run, edit, and deploy full-stack web and mobile apps.  
-[Momo](https://momoai.co/) - AI Photo Editor  
-
-
 
 ### Image
 
