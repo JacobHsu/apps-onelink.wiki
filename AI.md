@@ -4,6 +4,10 @@
 
 [Momo](https://momoai.co/) - AI Photo Editor 
 
+## Chat
+
+[Monica](https://monica.im/) - ChatGPT AI Assistant | GPT-4o, Claude 3.5, Gemini 1.5  
+
 ### Mind Map
 
 [GitMind](https://gitmind.com/) - AI Powered Mind Map, Flowchart, Whiteboard.
