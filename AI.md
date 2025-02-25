@@ -13,6 +13,13 @@
 [Cursorr](https://www.cursor.com/) - The AI Code Editor  
 [Bolt.new](https://bolt.new/) Prompt, run, edit, and deploy full-stack web and mobile apps.  
 
+[Firecrawl](https://www.firecrawl.dev/) Turn websites into LLM-ready data  
+
+### prompts 
+
+[CopyCoder](https://copycoder.ai/) Create powerful prompts for AI coding tools
+
+
 ### VSCode
 
 [Cline](https://cline.bot/) - Autonomous Coding Agent for VSCode
