@@ -12,6 +12,10 @@
 
 [GitMind](https://gitmind.com/) - AI Powered Mind Map, Flowchart, Whiteboard.
 
+### Workflow  
+
+[n8n](https://n8n.io/) - Powerful Workflow Automation Software & Tools 
+
 ## Code 
 
 [Cursorr](https://www.cursor.com/) - The AI Code Editor  
@@ -23,6 +27,9 @@
 
 [CopyCoder](https://copycoder.ai/) Create powerful prompts for AI coding tools
 
+### Design
+
+[Creatie](https://creatie.ai/) | Design something great together with AI on your side
 
 ### VSCode
 
