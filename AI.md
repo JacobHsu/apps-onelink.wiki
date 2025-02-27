@@ -6,7 +6,7 @@
 
 ## Chat
 
-[OpenRouter](https://openrouter.ai/) A unified interface for LLMs. Find the best models & prices for your prompts.
+[OpenRouter](https://openrouter.ai/) A unified interface for LLMs. Find the best models & prices for your prompts.  
 [Monica](https://monica.im/) - ChatGPT AI Assistant | GPT-4o, Claude 3.5, Gemini 1.5  
 
 ### Mind Map
