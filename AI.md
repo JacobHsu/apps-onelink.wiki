@@ -34,3 +34,7 @@
 ### VSCode
 
 [Cline](https://cline.bot/) - Autonomous Coding Agent for VSCode
+
+### website 
+
+[Wegic](https://wegic.ai/) | Your AI website team: designer, developer, manager
