@@ -2,12 +2,15 @@
 
 [Creati.ai](https://creati.ai/): Discover Top AI Tools & Solutions  
 
+WebDev [Arena Leaderboard](https://web.lmarena.ai/leaderboard)  
+
 [Momo](https://momoai.co/) - AI Photo Editor 
 
 ## Chat
 
 [OpenRouter](https://openrouter.ai/) A unified interface for LLMs. Find the best models & prices for your prompts.  
 [Monica](https://monica.im/) - ChatGPT AI Assistant | GPT-4o, Claude 3.5, Gemini 1.5  
+[Gemini](https://gemini.google.com/app?hl=zh-TW) 在 Chrome 網址列打「@」就能啟用 Google 的 AI 助理  
 
 ### Mind Map
 
