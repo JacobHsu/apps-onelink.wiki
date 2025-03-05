@@ -37,6 +37,10 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-signature-creator/id6502412936?platform=ipad) Creator
 
+## Meeting 
+
+[Notebook AI](https://apps.apple.com/us/app/notebook-ai-meeting-summarizer/id6535696830?platform=iphone) Meeting Summarizer
+
 ## Notes
 
 ## [computed](https://zh-hk.vuejs.org/guide/essentials/computed)  
