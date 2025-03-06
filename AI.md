@@ -11,6 +11,13 @@ WebDev [Arena Leaderboard](https://web.lmarena.ai/leaderboard)
 [OpenRouter](https://openrouter.ai/) A unified interface for LLMs. Find the best models & prices for your prompts.  
 [Monica](https://monica.im/) - ChatGPT AI Assistant | GPT-4o, Claude 3.5, Gemini 1.5  
 [Gemini](https://gemini.google.com/app?hl=zh-TW) 在 Chrome 網址列打「@」就能啟用 Google 的 AI 助理  
+[Grok](https://x.ai/) A free AI assistant designed by xAI  
+[YouLearn](https://www.youlearn.ai/) An Al tutor made for you  
+[ChatArt](https://www.chatartpro.com/) - AI Writer, AI SEO, AI Chatbot, Content Detector  
+[kuse](https://www.kuse.ai/) - The way to work in the AI Era  
+[Question AI](https://questionai.io/) - Free AI Homework Helper 
+
+[MetaGPT](https://deepwisdom.ai/) The Multi-Agent Framework: First AI Software Company  
 
 ### Mind Map
 
