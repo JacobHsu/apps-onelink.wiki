@@ -13,6 +13,11 @@ Paperless PDF DMS - [Captize](https://apps.apple.com/us/app/paperless-pdf-dms-ca
 [Transcribe AI](https://apps.apple.com/tw/app/audio-to-text-converter-app/id6451265628): Voice to Text   
 [MP4 to MP3 Converter](https://apps.apple.com/tw/app/mp4-to-mp3-converter/id6740079286)  
 
+
+## Knowledge
+
+[DrinkSmith](https://apps.apple.com/tw/app/drinksmith-home-bartending/id6451126617): Home Bartending
+
 ### Brain 
 
 IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games-simbo/id1670740872)  
