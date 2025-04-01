@@ -44,6 +44,10 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-signature-creator/id6502412936?platform=ipad) Creator
 
+## Sports 
+
+[Stadium Live](https://apps.apple.com/us/app/stadium-live-predict-games/id1485936601) | Predict Games
+
 ## AI Tool
 
 [Notebook AI](https://apps.apple.com/us/app/notebook-ai-meeting-summarizer/id6535696830?platform=iphone) Meeting Summarizer  
