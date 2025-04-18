@@ -36,6 +36,8 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 [Blissful](https://apps.apple.com/tw/app/blissful-journal-mood-tracker/id6476490678?platform=iphone) Journal, Mood Tracker  
 
+
+
 ### Fun
 
 [citywalks.live](https://citywalks.live/) 世界的城市行走
@@ -51,7 +53,11 @@ SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-sign
 
 ## Sports 
 
-[Stadium Live](https://apps.apple.com/us/app/stadium-live-predict-games/id1485936601) | Predict Games
+[Stadium Live](https://apps.apple.com/us/app/stadium-live-predict-games/id1485936601) | Predict Games  
+
+## Photo 
+
+[Passport Photo ID Visa Maker](https://apps.apple.com/us/app/passport-photo-id-visa-maker/id6677057383)
 
 ## AI Tool
 
