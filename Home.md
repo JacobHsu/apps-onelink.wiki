@@ -47,6 +47,10 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 [Artbreeder](https://www.artbreeder.com/) A collaborative tool for creating images with AI.
 
+### identifier 
+
+[PlantMind](https://apps.apple.com/tw/app/plantmind-plant-identifier/id6670704349?platform=iphone): Plant identifier
+
 ## Documents
 
 SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-signature-creator/id6502412936?platform=ipad) Creator
