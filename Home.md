@@ -32,6 +32,9 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 [FitAttack](https://apps.apple.com/tw/app/fitattack-work-out-at-home/id6449454470?platform=iphone): Work Out At Home     
 [MirrorFit](https://apps.apple.com/tw/app/mirrorfit-somatic-yoga-workout/id6470841460) － Somatic Yoga Workout  
 
+## Tools
+[Timix](https://apps.apple.com/tw/app/timix-omni-timer-for-all/id6477807870?platform=iphone) – Omni Timer for All
+
 ### Journal
 
 [Blissful](https://apps.apple.com/tw/app/blissful-journal-mood-tracker/id6476490678?platform=iphone) Journal, Mood Tracker  
