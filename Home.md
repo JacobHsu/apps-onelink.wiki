@@ -73,6 +73,10 @@ SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-sign
 [Notebook AI](https://apps.apple.com/us/app/notebook-ai-meeting-summarizer/id6535696830?platform=iphone) Meeting Summarizer  
 [Email Writer](https://apps.apple.com/tw/app/email-writer-ai-email-writer/id1671425399?platform=iphone) : AI Email Writer  
 
+## AI Chat
+
+[Frank](https://apps.apple.com/tw/app/ai-story-write-talk-chat/id6444862862): AI Chat Assistant
+
 ## Tasks
 
 [Dwell](https://apps.apple.com/us/app/dwell-roommates-organizer/id1482170167): Roommates Organizer 
