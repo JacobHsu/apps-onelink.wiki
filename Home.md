@@ -40,7 +40,9 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 [Blissful](https://apps.apple.com/tw/app/blissful-journal-mood-tracker/id6476490678?platform=iphone) Journal, Mood Tracker  
 
+## Games
 
+[50 Tiny Room Escape](https://apps.apple.com/tw/app/50-tiny-room-escape/id6449036685)
 
 ### Fun
 
