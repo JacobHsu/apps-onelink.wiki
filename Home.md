@@ -20,7 +20,8 @@ Paperless PDF DMS - [Captize](https://apps.apple.com/us/app/paperless-pdf-dms-ca
 
 ## Knowledge
 
-[DrinkSmith](https://apps.apple.com/tw/app/drinksmith-home-bartending/id6451126617): Home Bartending
+[DrinkSmith](https://apps.apple.com/tw/app/drinksmith-home-bartending/id6451126617): Home Bartending  
+[Space Gate](https://apps.apple.com/tw/app/space-gate-ar-solar-system/id6474214531): AR Solar System  
 
 ### Brain 
 
