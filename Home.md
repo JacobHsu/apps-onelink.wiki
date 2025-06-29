@@ -32,6 +32,7 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 [FitAttack](https://apps.apple.com/tw/app/fitattack-work-out-at-home/id6449454470?platform=iphone): Work Out At Home     
 [MirrorFit](https://apps.apple.com/tw/app/mirrorfit-somatic-yoga-workout/id6470841460) － Somatic Yoga Workout  
+[Elite Food](https://apps.apple.com/tw/app/elite-food-diary-eat-mindfully/id1548289459) Diary Eat Mindfully  
 
 ## Tools
 
