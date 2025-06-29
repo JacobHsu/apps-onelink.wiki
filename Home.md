@@ -46,6 +46,10 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 [50 Tiny Room Escape](https://apps.apple.com/tw/app/50-tiny-room-escape/id6449036685)
 
+## Tabletop game
+
+記分板 - [Scory](https://apps.apple.com/tw/app/%E8%AE%B0%E5%88%86%E6%9D%BF-scory/id6538715670?platform=iphone)
+
 ### Fun
 
 [citywalks.live](https://citywalks.live/) 世界的城市行走
