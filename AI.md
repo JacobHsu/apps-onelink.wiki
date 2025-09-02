@@ -50,3 +50,7 @@ WebDev [Arena Leaderboard](https://web.lmarena.ai/leaderboard)
 ### website 
 
 [Wegic](https://wegic.ai/) | Your AI website team: designer, developer, manager
+
+### Apps
+
+[Me.bot](https://apps.apple.com/tw/app/me-bot-your-ai-second-me/id6475769640?platform=iphone) - Your AI Second Me
