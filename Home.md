@@ -13,6 +13,10 @@ Paperless PDF DMS - [Captize](https://apps.apple.com/us/app/paperless-pdf-dms-ca
 [Transcribe AI](https://apps.apple.com/tw/app/audio-to-text-converter-app/id6451265628): Voice to Text   
 [MP4 to MP3 Converter](https://apps.apple.com/tw/app/mp4-to-mp3-converter/id6740079286)  
 
+## Sound
+
+[WaveMix Sleep Sound Soundscape](https://apps.apple.com/tw/app/wavemix-sleep-sound-soundscape/id6470282762)  
+
 ### Noise Sound
 
 [Slo](https://apps.apple.com/tw/app/slo-brown-noise-sound-machine/id6739538343): Brown Noise Sound Machine
