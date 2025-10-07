@@ -12,6 +12,7 @@ Paperless PDF DMS - [Captize](https://apps.apple.com/us/app/paperless-pdf-dms-ca
 [Voicemaker](https://voicemaker.in/) - Text to Speech Converter  
 [Transcribe AI](https://apps.apple.com/tw/app/audio-to-text-converter-app/id6451265628): Voice to Text   
 [MP4 to MP3 Converter](https://apps.apple.com/tw/app/mp4-to-mp3-converter/id6740079286)  
+[CalmMind](https://apps.apple.com/us/app/calmmind-relax-breathe/id6477401068) : Relax & Breathe  
 
 ## Sound
 
