@@ -19,6 +19,7 @@ Paperless PDF DMS - [Captize](https://apps.apple.com/us/app/paperless-pdf-dms-ca
 [WaveMix Sleep Sound Soundscape](https://apps.apple.com/tw/app/wavemix-sleep-sound-soundscape/id6470282762)  
 
 [Music](https://apps.apple.com/us/app/music-simple-music-streaming/id1481685496) : Simple Music Streaming  
+[Music Downloader / MP3 Player](https://apps.apple.com/us/app/music-downloader-mp3-player/id1447312762)  
 
 ### Noise Sound
 
