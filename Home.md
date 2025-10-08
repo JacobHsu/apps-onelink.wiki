@@ -35,7 +35,8 @@ Paperless PDF DMS - [Captize](https://apps.apple.com/us/app/paperless-pdf-dms-ca
 
 IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games-simbo/id1670740872)  
 [Propel](https://apps.apple.com/tw/app/propel-adhd過動症智力遊戲-專注的動腦-益智遊戲/id6472498233?platform=iphone): ADHD過動症智力遊戲，專注的動腦、益智遊戲
-[aptitude-test](https://aptitude-test.com/)
+[aptitude-test](https://aptitude-test.com/)  
+[BrainDeck](https://apps.apple.com/tw/app/ai-flashcards-braindeck/id6476791990): AI Flashcards  
 
 ### Fit
 
