@@ -45,6 +45,10 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 [Elite Food](https://apps.apple.com/tw/app/elite-food-diary-eat-mindfully/id1548289459) Diary Eat Mindfully  
 [Fitpulse](https://apps.apple.com/tw/app/fitpulse-健身計劃者/id6746181610?platform=iphone)：健身計劃者  
 
+### Breathing 
+
+呼吸 冥想, 正念: [Breathing exercises](https://apps.apple.com/tw/app/呼吸-冥想-正念5-breathing-exercises/id1590477138)  
+
 ## Tools
 
 [Timix](https://apps.apple.com/tw/app/timix-omni-timer-for-all/id6477807870?platform=iphone) – Omni Timer for All
