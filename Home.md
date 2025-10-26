@@ -4,7 +4,9 @@
 
 ### Habit
 
-待辦清單、每日計畫、習慣打卡、任務管理：[Planelle](https://apps.apple.com/tw/app/待辦清單-每日計畫-習慣打卡-任務管理-planelle/id6744783858)
+[Haptive](https://apps.apple.com/tw/app/haptive-stop-procrastination/id1620752370) - Stop Procrastination  
+待辦清單、每日計畫、習慣打卡、任務管理：[Planelle](https://apps.apple.com/tw/app/待辦清單-每日計畫-習慣打卡-任務管理-planelle/id6744783858)  
+[To-do list & task manager](https://apps.apple.com/tw/app/to-do-list-task-manager/id6497716500)  
 
 ### PDF 
 
