@@ -2,6 +2,10 @@
 
 [Paywall Screens](https://www.paywallscreens.com/) real-world paywalls from the best apps
 
+### Habit
+
+待辦清單、每日計畫、習慣打卡、任務管理：[Planelle](https://apps.apple.com/tw/app/待辦清單-每日計畫-習慣打卡-任務管理-planelle/id6744783858)
+
 ### PDF 
 
 [PDF Drive](https://www.pdfdrive.com/)  - Search and download PDF files for free.  
