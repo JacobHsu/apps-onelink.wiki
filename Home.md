@@ -54,6 +54,7 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 [Fitpulse](https://apps.apple.com/tw/app/fitpulse-健身計劃者/id6746181610?platform=iphone)：健身計劃者  
 [Hypertrophy Log](https://apps.apple.com/tw/app/hypertrophy-log-aesthetics/id6450398336) - Aesthetics  
 [Easy Chair Workout For Men](https://apps.apple.com/tw/app/easy-chair-workout-for-men/id6740841796)  
+[TrainAI](https://apps.apple.com/tw/app/trainai-workout-meal-planner/id6475954617)-Workout & Meal Planner  
 
 ### Breathing 
 
