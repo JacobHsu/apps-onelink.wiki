@@ -46,6 +46,7 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ### Fit
 
+[gym](https://apps.apple.com/tw/app/gym-%E5%81%A5%E8%BA%AB-%E5%81%A5%E8%BA%AB%E8%BD%AF%E4%BB%B6-%E9%94%BB%E7%82%BC%E8%BD%AF%E4%BB%B6-%E5%87%8F%E8%82%A5%E8%BD%AF%E4%BB%B6-%E8%BF%90%E5%8A%A8%E5%81%A5%E5%BA%B7/id1350534443) -健身  
 [FitAttack](https://apps.apple.com/tw/app/fitattack-work-out-at-home/id6449454470?platform=iphone): Work Out At Home     
 [MirrorFit](https://apps.apple.com/tw/app/mirrorfit-somatic-yoga-workout/id6470841460) － Somatic Yoga Workout  
 [Elite Food](https://apps.apple.com/tw/app/elite-food-diary-eat-mindfully/id1548289459) Diary Eat Mindfully  
