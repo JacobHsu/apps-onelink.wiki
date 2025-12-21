@@ -7,6 +7,7 @@
 [Haptive](https://apps.apple.com/tw/app/haptive-stop-procrastination/id1620752370) - Stop Procrastination  
 待辦清單、每日計畫、習慣打卡、任務管理：[Planelle](https://apps.apple.com/tw/app/待辦清單-每日計畫-習慣打卡-任務管理-planelle/id6744783858)  
 [To-do list & task manager](https://apps.apple.com/tw/app/to-do-list-task-manager/id6497716500)  
+[Structured](https://apps.apple.com/tw/app/structured-%E6%AF%8F%E6%97%A5%E8%A8%88%E5%8A%83/id1499198946) - 每日計劃  `Life NT 830`  
 
 ### PDF 
 
