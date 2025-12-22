@@ -70,7 +70,8 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ## News
 
-[Todaii Easy Japanese: 日文學習](https://apps.apple.com/tw/app/todaii-easy-japanese-日文學習?platform=iphone)
+[Todaii](https://apps.apple.com/tw/app/todaii-english-%E5%AD%B8%E8%8B%B1%E6%96%87-%E6%9B%B4%E5%BF%AB-%E6%9B%B4%E5%A5%BD/id1625797002): English - 學英文，更快、更好  
+[Todaii Easy Japanese: 日文學習](https://apps.apple.com/tw/app/todaii-easy-japanese-日文學習?platform=iphone)  
 [Easy Korean News 쉬운 한국어 뉴스](https://apps.apple.com/tw/app/easy-korean-news-쉬운-한국어-뉴스/id1441601041)
 
 ## Games
