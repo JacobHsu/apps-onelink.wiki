@@ -64,6 +64,10 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 [Timix](https://apps.apple.com/tw/app/timix-omni-timer-for-all/id6477807870?platform=iphone) – Omni Timer for All
 
+## Photos
+
+[ACDSee Pro](https://apps.apple.com/tw/app/acdsee-pro/id968591710)
+
 ### Journal
 
 [Blissful](https://apps.apple.com/tw/app/blissful-journal-mood-tracker/id6476490678?platform=iphone) Journal, Mood Tracker  
