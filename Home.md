@@ -80,7 +80,8 @@ IQ Test & Brain Games: [Simbo](https://apps.apple.com/tw/app/iq-test-brain-games
 
 ## Games
 
-[50 Tiny Room Escape](https://apps.apple.com/tw/app/50-tiny-room-escape/id6449036685)
+[50 Tiny Room Escape](https://apps.apple.com/tw/app/50-tiny-room-escape/id6449036685)   
+[PlayToEarn](https://playtoearn.com)  
 
 ## Tabletop game
 
