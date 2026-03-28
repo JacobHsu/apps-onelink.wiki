@@ -2,7 +2,6 @@
 
 ## Overview
 - [[Home]]
-- [[Info]]
 
 
 ### Apps & AI
