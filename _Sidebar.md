@@ -2,8 +2,8 @@
 
 ## Overview
 - [[Home]]
+- [[Info]]
 
-## Pages
 
 ### Apps & AI
 - [[AI]]
