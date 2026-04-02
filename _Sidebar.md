@@ -13,3 +13,4 @@
 
 ### Docs
 - [[TESTING_GUIDE]]
+- [[Lighthouse]]
