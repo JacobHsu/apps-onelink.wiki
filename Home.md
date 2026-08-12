@@ -130,6 +130,10 @@ SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-sign
 
 [Dwell](https://apps.apple.com/us/app/dwell-roommates-organizer/id1482170167): Roommates Organizer 
 
+## Cards
+
+[PokePrice](https://apps.apple.com/us/app/pokeprice-tcg-card-scanner/id6756879281) – TCG Card Scanner
+
 ## Notes
 
 ## [computed](https://zh-hk.vuejs.org/guide/essentials/computed)  
