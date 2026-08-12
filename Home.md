@@ -136,17 +136,6 @@ SimpleSign: Electronic [Signature](https://apps.apple.com/tw/app/electronic-sign
 
 ## Notes
 
-## [computed](https://zh-hk.vuejs.org/guide/essentials/computed)  
-
-使用 `computed` 是因為 socialLinks 是基於 props.acc 的計算屬性。這意味著 socialLinks 的值是從 props.acc 中的多個屬性計算得出的，並且當 props.acc 的值改變時，socialLinks 會自動重新計算並更新。
-
-這樣做的好處是：
-
-響應性：當 props.acc 中的屬性改變時，socialLinks 會自動更新，並且任何依賴 socialLinks 的模板部分也會自動重新渲染。
-性能優化：computed 屬性會緩存其結果，只有在其依賴的數據改變時才會重新計算，這可以避免不必要的計算和重新渲染。
-
-## [Suspense](https://zh-hk.vuejs.org/guide/built-ins/suspense.html)
-
-`<Suspense>` 是一個內置組件，用來在組件樹中協調對異步依賴的處理。它讓我們可以在組件樹上層等待下層的多個嵌套異步依賴項解析完成，並可以在等待時渲染一個加載狀態。
+[Ideon](https://apps.apple.com/us/app/ideon-scroll-your-own-ideas/id6783103263): Scroll Your Own Ideas
 
 
